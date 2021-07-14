@@ -101,7 +101,9 @@ Edit Profile」をクリックすると、自分のページが表示され、�
 
 IGARSS 2021 現地組織委員会
 
-
-
-www.DeepL.com/Translator（無料版）で翻訳しました。
 ```
+
+
+## IGARSS　メモ
+---
+
