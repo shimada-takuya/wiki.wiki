@@ -167,5 +167,21 @@ IGARSS聴講について、以下お願い事項です。
 ## 聴講内容
 ---
 
+### WE2.MM-16.3 POTENTIAL OF THE GLOBAL PRECIPITATION MEASUREMENT CONSTELLATION FOR CHARACTERIZING THE POLAR FIRN
+---
+- シミュレーションのモデルとして、放射線の周波数と入射角、偏光、積雪の深さから輝度温度導くモデルを定義している。
+- このシミュレーションの輝度温度と衛星観測値が高い相関を示していることから、GPMコンステレーションの多周波放射計による測定が、南極万年雪の特徴を明らかにする可能性があることがわかる。
+- シミュレーション結果では周波数と感度を持つ万年雪の深さに相関があることもわかっている
+
+
+### TU1.O-13.3 A MULTI-CHANNEL 3D CONVOLUTIONAL-RECURRENT NEURAL NETWORK FOR CONVECTIVE STORM NOWCASTING
+---
+ConvRNN(畳み込み付きリカレントニューラルネットワーク)を用いた気象のナウキャスティング(気象予報)
+- ３D-CRN:マルチチャンネル3次元コンボリューショナル・リカレント・ニューラルネットワーク
+ - 3次元生レーダーデータと3次元生再解析データ(VDRAS)の両方を利用しています。
+ - 少量のデータセットでConvRNNによるナウキャスティング(気象予報)モデルを構築可能
+- 気象観測データを用いて評価を行ったところ、3D-CRNでの正答率は、trajGRUに対して、１０％程度上昇
+ - trajGRU(Trajectoryのゲート付きリカレントユニット):ナウキャスティングによく使用されるRNNのゲート機構
+
 ## メモ
 ---
